@@ -60,7 +60,7 @@ export function buildCartOrderWhatsAppUrl(items: CartItem[], subtotal: number): 
   });
 
   lines.push(``);
-  lines.push(`*Estimated Subtotal:* ${formatPKR(subtotal)}`);
+  lines.push(`*Order Subtotal:* ${formatPKR(subtotal)}`);
   lines.push(`*Customer Order Request:* Please confirm stock, final pricing, and installation/delivery details.`);
 
   return buildWhatsAppUrl(lines.join('\n'));

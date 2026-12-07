@@ -8,7 +8,7 @@ import { PRODUCTS } from '../data/products';
 import { useDocumentMeta } from '../utils/seo';
 
 type SortOption = 'featured' | 'price-asc' | 'price-desc' | 'name-asc';
-type PriceRangeOption = 'all' | 'under-25k' | '25k-45k' | 'above-45k';
+type PriceRangeOption = 'all' | '59000' | '60000';
 
 const INITIAL_VISIBLE_COUNT = 8;
 const LOAD_MORE_STEP = 4;
@@ -73,11 +73,7 @@ export function ShopPage() {
         return false;
       }
 
-      if (priceRange === 'under-25k' && product.pricePKR >= 25000) return false;
-      if (priceRange === '25k-45k' && (product.pricePKR < 25000 || product.pricePKR > 45000)) {
-        return false;
-      }
-      if (priceRange === 'above-45k' && product.pricePKR <= 45000) return false;
+      if (priceRange !== 'all' && product.pricePKR !== Number(priceRange)) return false;
 
       if (q) {
         const matchesName = product.name.toLowerCase().includes(q);
@@ -130,8 +126,8 @@ export function ShopPage() {
           </p>
           <p className="mt-3 max-w-2xl text-xs leading-relaxed text-neutral-300 sm:text-sm">
             Explore custom seat covers, full seat poshish, passenger van upholstery, and coordinated
-            roof and cabin trim. Hiace High Roof seat covers are PKR 59,000–60,000; custom poshish
-            and full-cabin service prices are estimates based on your van layout.
+            roof and cabin trim. Every product is priced between PKR 59,000 and PKR 60,000;
+            confirm fitment and selected design with our studio.
           </p>
         </div>
       </section>
@@ -198,9 +194,8 @@ export function ShopPage() {
                 className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2.5 text-xs font-medium text-neutral-800 focus:border-amber-500 focus:outline-none sm:text-sm"
               >
                 <option value="all">All Price Ranges (PKR)</option>
-                <option value="under-25k">Under PKR 25,000</option>
-                <option value="25k-45k">PKR 25,000 – 45,000</option>
-                <option value="above-45k">Above PKR 45,000</option>
+                <option value="59000">PKR 59,000</option>
+                <option value="60000">PKR 60,000</option>
               </select>
             </div>
 
@@ -257,7 +252,7 @@ export function ShopPage() {
               </span>
             </div>
             <span className="rounded-md bg-amber-100 px-2.5 py-1 text-[11px] font-medium text-amber-900">
-              Seat covers: PKR 59,000–60,000 • Custom services: estimate on WhatsApp
+              All products: PKR 59,000–60,000
             </span>
           </div>
 

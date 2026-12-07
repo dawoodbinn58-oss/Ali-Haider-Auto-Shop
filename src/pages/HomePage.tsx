@@ -83,8 +83,8 @@ export function HomePage() {
                 Popular Hiace High Roof Designs
               </h2>
               <p className="mt-2 max-w-2xl text-sm text-neutral-600">
-                Hiace High Roof seat covers are PKR 59,000–60,000. Custom poshish and full-cabin
-                service estimates depend on your van’s layout and requested work.
+                All products are priced from PKR 59,000 to PKR 60,000. Confirm your Hiace fitment
+                and selected design with us on WhatsApp.
               </p>
               <p className="mt-2 text-xs text-neutral-500">
                 Photos are design references; final patterns and colors are confirmed against your van.

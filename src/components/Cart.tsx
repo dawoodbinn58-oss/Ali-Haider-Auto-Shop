@@ -168,7 +168,7 @@ export function Cart() {
             {items.length > 0 && (
               <div className="border-t border-neutral-200 bg-neutral-50 px-5 py-4">
                 <div className="mb-3 rounded-lg border border-amber-300/60 bg-amber-50 px-3 py-2 text-[11px] text-amber-900">
-                  Seat covers are PKR 59,000–60,000. Custom service estimates and fitting details are confirmed on WhatsApp.
+                  All products are PKR 59,000–60,000. Confirm fitment and booking details on WhatsApp.
                 </div>
 
                 <div className="space-y-1.5 text-sm">

@@ -149,7 +149,7 @@ export function Footer() {
             © {currentYear} <span className="text-neutral-300">{BUSINESS_INFO.name}</span>. All
             rights reserved.
           </p>
-          <p>Seat covers: PKR 59,000–60,000 • Custom service estimates confirmed with the studio.</p>
+          <p>All products PKR 59,000–60,000 • confirm fitment and booking details with the studio.</p>
         </div>
       </div>
     </footer>

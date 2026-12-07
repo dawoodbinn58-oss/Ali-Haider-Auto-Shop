@@ -1,7 +1,7 @@
 import type { Product } from '../types';
 
 /**
- * Seat-cover prices are fixed in PKR; custom poshish and cabin-service prices remain estimates.
+ * All catalog prices are fixed in the PKR 59,000–60,000 range.
  */
 export const PRODUCTS: Product[] = [
   {
@@ -110,8 +110,8 @@ export const PRODUCTS: Product[] = [
     sku: 'AHAS-CP-201',
     category: 'custom-seat-poshish',
     categoryLabel: 'Custom Seat Poshish',
-    pricePKR: 98000,
-    isSamplePrice: true,
+    pricePKR: 59000,
+    isSamplePrice: false,
     badge: 'Made to Measure',
     shortDescription:
       'A made-to-measure seat upholstery refresh planned around your van’s rows and passenger use.',
@@ -133,7 +133,7 @@ export const PRODUCTS: Product[] = [
     craftsmanshipNotes: [
       'Seat-by-seat measurement before cutting',
       'Stitching and panel design selected with you',
-      'Scope and sample estimate confirmed after inspection',
+      'Vehicle fitment and included work confirmed before booking',
     ],
   },
   {
@@ -143,8 +143,8 @@ export const PRODUCTS: Product[] = [
     sku: 'AHAS-CP-205',
     category: 'custom-seat-poshish',
     categoryLabel: 'Custom Seat Poshish',
-    pricePKR: 112000,
-    isSamplePrice: true,
+    pricePKR: 60000,
+    isSamplePrice: false,
     badge: 'Custom Stitching',
     shortDescription:
       'Refined seat panels, supportive foam options, and contrasting stitch details for a premium cabin.',
@@ -176,8 +176,8 @@ export const PRODUCTS: Product[] = [
     sku: 'AHAS-VU-301',
     category: 'luxury-van-upholstery',
     categoryLabel: 'Passenger Van Upholstery',
-    pricePKR: 165000,
-    isSamplePrice: true,
+    pricePKR: 60000,
+    isSamplePrice: false,
     badge: 'Full Cabin',
     shortDescription:
       'A coordinated refresh for passenger seats, armrests, and selected interior touchpoints.',
@@ -209,8 +209,8 @@ export const PRODUCTS: Product[] = [
     sku: 'AHAS-IT-401',
     category: 'high-roof-interior-trim',
     categoryLabel: 'High Roof Interior Decoration',
-    pricePKR: 85000,
-    isSamplePrice: true,
+    pricePKR: 59000,
+    isSamplePrice: false,
     badge: 'Cabin Finish',
     shortDescription:
       'Coordinate roof lining, side panels, and seat upholstery for a finished passenger cabin.',
@@ -242,8 +242,8 @@ export const PRODUCTS: Product[] = [
     sku: 'AHAS-IT-408',
     category: 'high-roof-interior-trim',
     categoryLabel: 'High Roof Interior Decoration',
-    pricePKR: 48000,
-    isSamplePrice: true,
+    pricePKR: 59000,
+    isSamplePrice: false,
     shortDescription:
       'Matching finishes for door panels, armrests, and selected cabin details.',
     description:
