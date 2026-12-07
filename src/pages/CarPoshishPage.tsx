@@ -43,7 +43,7 @@ export function CarPoshishPage() {
       {/* Hero Banner */}
       <section className="relative isolate overflow-hidden bg-neutral-950 text-white">
         <img
-          src="/images/van-seat-poshish.jpg"
+          src="/images/high-roof-seat-poshish-grey-pair.jpeg"
           alt="Coordinated passenger van seat upholstery and interior trim"
           className="absolute inset-0 -z-20 h-full w-full object-cover opacity-40"
         />

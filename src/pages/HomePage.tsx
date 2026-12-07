@@ -157,7 +157,7 @@ export function HomePage() {
             className="relative overflow-hidden rounded-2xl border border-neutral-200 bg-neutral-950 shadow-xl"
           >
             <img
-              src="/images/van-seat-poshish.jpg"
+              src="/images/high-roof-seat-poshish-grey-pair.jpeg"
               alt="Passenger van seats with coordinated upholstery and cabin trim"
               loading="lazy"
               className="h-80 w-full object-cover sm:h-[420px]"

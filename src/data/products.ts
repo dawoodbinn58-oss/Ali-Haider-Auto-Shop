@@ -6,8 +6,8 @@ import type { Product } from '../types';
 export const PRODUCTS: Product[] = [
   {
     id: 'prod-01',
-    slug: 'hiace-high-roof-black-diamond-seat-covers',
-    name: 'Hiace High Roof Black Diamond Seat Poshish',
+    slug: 'hiace-high-roof-red-black-seat-poshish',
+    name: 'Hiace High Roof Red & Black Seat Poshish',
     sku: 'AHAS-HR-101',
     category: 'high-roof-seat-covers',
     categoryLabel: 'Hiace High Roof Seat Covers',
@@ -15,20 +15,20 @@ export const PRODUCTS: Product[] = [
     isSamplePrice: false,
     badge: 'Popular Design',
     shortDescription:
-      'Black leather-look upholstery with diamond-quilted centers and neat contrast stitching.',
+      'Bold red side panels with black seat centers and clean horizontal stitching.',
     description:
-      'A coordinated black seat-cover design for Toyota Hiace High Roof passenger vans. We measure the seat rows, headrests, and armrests before cutting so the fitted covers follow your van’s actual layout. Select smooth or perforated center panels and a thread color to suit your interior.',
+      'A striking red-and-black passenger seat design photographed in a local upholstery workshop. Use it as a style reference for your Hiace High Roof seat poshish; final fitment is measured against your van’s actual seats.',
     images: [
-      '/images/high-roof-van-seating.jpg',
-      '/images/high-roof-passenger-van.jpg',
-      '/images/custom-van-seat-design.jpg',
+      '/images/high-roof-seat-poshish-red-black.jpeg',
+      '/images/high-roof-seat-poshish-grey-pair.jpeg',
+      '/images/high-roof-seat-poshish-grey-single.jpeg',
     ],
-    materials: ['Automotive leather-look', 'Perforated leather-look', 'Breathable woven fabric'],
+    materials: ['Automotive leather-look', 'Smooth upholstery leatherette', 'Contrast upholstery thread'],
     compatibleCars: [
       'Toyota Hiace High Roof — confirm model year',
       'Toyota Hiace Commuter High Roof — confirm seat layout',
     ],
-    colors: ['Black / Black Stitch', 'Black / Gold Stitch', 'Black / Tan Panels'],
+    colors: ['Black / Red', 'Black / Red Stitch', 'Custom color combination'],
     inStock: true,
     featured: true,
     craftsmanshipNotes: [
@@ -39,8 +39,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-02',
-    slug: 'hiace-high-roof-tan-charcoal-seat-covers',
-    name: 'Tan & Charcoal High Roof Passenger Seat Covers',
+    slug: 'hiace-high-roof-grey-diamond-seat-covers',
+    name: 'Grey Diamond-Quilted High Roof Seat Covers',
     sku: 'AHAS-HR-104',
     category: 'high-roof-seat-covers',
     categoryLabel: 'Hiace High Roof Seat Covers',
@@ -48,20 +48,20 @@ export const PRODUCTS: Product[] = [
     isSamplePrice: false,
     badge: 'Two-Tone',
     shortDescription:
-      'Warm tan seating with charcoal side panels, piping, and matching headrest covers.',
+      'Grey upholstery with diamond-quilted center panels and smooth side bolsters.',
     description:
-      'A two-tone passenger-van finish that balances a light tan seat face with darker, practical side panels. The design can be adapted row by row to your Toyota Hiace High Roof, including headrests and armrests where fitted.',
+      'A clean grey seat design with quilted center inserts, shown on a passenger seat pair. Bring your Hiace High Roof model and seat layout so the cover pattern can be checked for fit.',
     images: [
-      '/images/custom-van-seat-design.jpg',
-      '/images/van-seat-poshish.jpg',
-      '/images/high-roof-van-seating.jpg',
+      '/images/high-roof-seat-poshish-grey-pair.jpeg',
+      '/images/high-roof-seat-poshish-grey-single.jpeg',
+      '/images/high-roof-seat-poshish-red-black.jpeg',
     ],
-    materials: ['Tan leather-look', 'Charcoal leather-look', 'High-density upholstery foam'],
+    materials: ['Grey leather-look upholstery', 'Diamond-quilted upholstery insert', 'Contrast upholstery thread'],
     compatibleCars: [
       'Toyota Hiace High Roof — confirm model year',
       'Toyota Hiace Commuter High Roof — confirm seat layout',
     ],
-    colors: ['Tan / Charcoal', 'Beige / Dark Brown', 'Tan / Black Piping'],
+    colors: ['Grey / Grey Stitch', 'Grey / Black Stitch', 'Custom stitch color'],
     inStock: true,
     featured: true,
     craftsmanshipNotes: [
@@ -72,8 +72,8 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-03',
-    slug: 'hiace-high-roof-breathable-fabric-seat-covers',
-    name: 'Breathable Fabric Hiace High Roof Seat Covers',
+    slug: 'hiace-high-roof-grey-quilted-seat-poshish',
+    name: 'Grey Quilted Hiace High Roof Seat Poshish',
     sku: 'AHAS-HR-108',
     category: 'high-roof-seat-covers',
     categoryLabel: 'Hiace High Roof Seat Covers',
@@ -81,20 +81,20 @@ export const PRODUCTS: Product[] = [
     isSamplePrice: false,
     badge: 'Everyday Comfort',
     shortDescription:
-      'Durable, breathable fabric upholstery for passenger vans used for daily travel.',
+      'A single-seat view of grey upholstery, quilted insert panels, and carefully finished bolsters.',
     description:
-      'A practical fabric option for busy passenger vans. Choose a close-woven seat fabric and coordinating side panels, then have the pattern measured for the Hiace High Roof seats.',
+      'A closer look at the grey quilted seat finish. This style can be adapted for Hiace High Roof passenger seats after the seat shape and row layout are checked.',
     images: [
-      '/images/high-roof-passenger-van.jpg',
-      '/images/high-roof-van-seating.jpg',
-      '/images/van-seat-poshish.jpg',
+      '/images/high-roof-seat-poshish-grey-single.jpeg',
+      '/images/high-roof-seat-poshish-grey-pair.jpeg',
+      '/images/high-roof-seat-poshish-red-black.jpeg',
     ],
-    materials: ['Breathable automotive fabric', 'Heavy-weave seat fabric', 'Foam-backed upholstery cloth'],
+    materials: ['Grey leather-look upholstery', 'Diamond-quilted upholstery insert', 'Upholstery foam'],
     compatibleCars: [
       'Toyota Hiace High Roof — confirm model year',
       'Toyota Hiace Commuter High Roof — confirm seat layout',
     ],
-    colors: ['Charcoal', 'Black / Grey', 'Custom fabric swatches'],
+    colors: ['Grey / Black Stitch', 'Grey / Grey Stitch', 'Custom stitch color'],
     inStock: true,
     featured: true,
     craftsmanshipNotes: [
@@ -118,9 +118,9 @@ export const PRODUCTS: Product[] = [
     description:
       'Refresh your Hiace High Roof seats with a custom upholstery design. Discuss the existing seat condition, preferred foam feel, panel pattern, and materials with the studio; the final scope is confirmed after the van and seating layout are checked.',
     images: [
-      '/images/van-seat-poshish.jpg',
-      '/images/custom-van-seat-design.jpg',
-      '/images/high-roof-van-seating.jpg',
+      '/images/high-roof-seat-poshish-grey-pair.jpeg',
+      '/images/high-roof-seat-poshish-grey-single.jpeg',
+      '/images/high-roof-seat-poshish-red-black.jpeg',
     ],
     materials: ['Leather-look upholstery', 'Breathable fabric', 'Foam and upholstery materials'],
     compatibleCars: [
@@ -151,9 +151,9 @@ export const PRODUCTS: Product[] = [
     description:
       'Plan a more refined Hiace passenger cabin with coordinated seat faces, side bolsters, and headrests. Choose a restrained diamond pattern, horizontal channels, or clean plain panels with matching contrast thread.',
     images: [
-      '/images/custom-van-seat-design.jpg',
-      '/images/van-seat-poshish.jpg',
-      '/images/high-roof-passenger-van.jpg',
+      '/images/high-roof-seat-poshish-red-black.jpeg',
+      '/images/high-roof-seat-poshish-grey-pair.jpeg',
+      '/images/high-roof-seat-poshish-grey-single.jpeg',
     ],
     materials: ['Perforated leather-look', 'Smooth leather-look', 'Upholstery foam options'],
     compatibleCars: [
@@ -184,9 +184,9 @@ export const PRODUCTS: Product[] = [
     description:
       'Bring the passenger cabin together with coordinated seat upholstery and selected matching trim. Because High Roof vans differ in row count and existing fit-out, the final package is quoted after reviewing your vehicle and requested work.',
     images: [
-      '/images/van-seat-poshish.jpg',
-      '/images/high-roof-passenger-van.jpg',
-      '/images/high-roof-van-seating.jpg',
+      '/images/high-roof-seat-poshish-grey-pair.jpeg',
+      '/images/high-roof-seat-poshish-red-black.jpeg',
+      '/images/high-roof-seat-poshish-grey-single.jpeg',
     ],
     materials: ['Leather-look upholstery', 'Breathable woven fabric', 'Matching trim material'],
     compatibleCars: [
@@ -217,9 +217,9 @@ export const PRODUCTS: Product[] = [
     description:
       'Complete the look of your High Roof passenger van with coordinated ceiling lining and selected side-panel finishing. Material and installation details are agreed after checking the existing cabin trim and vehicle layout.',
     images: [
-      '/images/high-roof-passenger-van.jpg',
-      '/images/van-seat-poshish.jpg',
-      '/images/high-roof-van-seating.jpg',
+      '/images/high-roof-seat-poshish-grey-single.jpeg',
+      '/images/high-roof-seat-poshish-grey-pair.jpeg',
+      '/images/high-roof-seat-poshish-red-black.jpeg',
     ],
     materials: ['Automotive roof-lining fabric', 'Matching leather-look trim', 'Upholstery adhesive'],
     compatibleCars: [
@@ -249,9 +249,9 @@ export const PRODUCTS: Product[] = [
     description:
       'Add a coordinated finish to the parts passengers see and touch. Door inserts, armrests, and selected trim can be matched to your seat poshish in a practical material and stitch color of your choice.',
     images: [
-      '/images/high-roof-van-seating.jpg',
-      '/images/custom-van-seat-design.jpg',
-      '/images/van-seat-poshish.jpg',
+      '/images/high-roof-seat-poshish-grey-pair.jpeg',
+      '/images/high-roof-seat-poshish-grey-single.jpeg',
+      '/images/high-roof-seat-poshish-red-black.jpeg',
     ],
     materials: ['Leather-look panel material', 'Automotive fabric', 'Contrast upholstery thread'],
     compatibleCars: [

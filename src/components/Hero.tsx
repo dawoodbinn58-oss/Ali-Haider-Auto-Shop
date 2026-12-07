@@ -15,7 +15,7 @@ export function Hero() {
         className="absolute inset-0 -z-20"
       >
         <img
-          src="/images/high-roof-van-seating.jpg"
+          src="/images/high-roof-seat-poshish-red-black.jpeg"
           alt="Passenger van cabin with upholstered seats and high roof interior trim"
           className="h-full w-full object-cover object-center opacity-50"
         />

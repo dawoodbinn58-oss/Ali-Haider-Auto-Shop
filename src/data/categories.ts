@@ -8,7 +8,7 @@ export const CATEGORIES: Category[] = [
     tagline: 'Measured for Your Seat Rows',
     description:
       'Custom-fit leather-look, breathable fabric, and quilted seat covers for Toyota Hiace High Roof vans.',
-    image: '/images/high-roof-van-seating.jpg',
+    image: '/images/high-roof-seat-poshish-red-black.jpeg',
     route: '/seat-covers?category=high-roof-seat-covers',
   },
   {
@@ -18,7 +18,7 @@ export const CATEGORIES: Category[] = [
     tagline: 'Your Design, Hand-Finished',
     description:
       'Choose seat shapes, foam feel, two-tone panels, contrast piping, and stitching for a personal cabin.',
-    image: '/images/custom-van-seat-design.jpg',
+    image: '/images/high-roof-seat-poshish-grey-single.jpeg',
     route: '/car-poshish',
   },
   {
@@ -28,7 +28,7 @@ export const CATEGORIES: Category[] = [
     tagline: 'Comfort Across Every Row',
     description:
       'Coordinated upholstery for Hiace passenger seating, armrests, side panels, and high-roof cabin interiors.',
-    image: '/images/van-seat-poshish.jpg',
+    image: '/images/high-roof-seat-poshish-grey-pair.jpeg',
     route: '/shop?category=luxury-van-upholstery',
   },
   {
@@ -38,7 +38,7 @@ export const CATEGORIES: Category[] = [
     tagline: 'Ceiling, Panels & Finishing',
     description:
       'Coordinate roof lining, door panels, curtains, and trim with the custom seat upholstery.',
-    image: '/images/high-roof-passenger-van.jpg',
+    image: '/images/high-roof-seat-poshish-grey-pair.jpeg',
     route: '/shop?category=high-roof-interior-trim',
   },
 ];

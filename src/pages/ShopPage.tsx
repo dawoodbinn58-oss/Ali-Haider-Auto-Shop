@@ -112,7 +112,7 @@ export function ShopPage() {
       {/* Collection Banner */}
       <section className="relative isolate overflow-hidden bg-neutral-950 text-white">
         <img
-          src="/images/custom-van-seat-design.jpg"
+          src="/images/high-roof-seat-poshish-grey-pair.jpeg"
           alt="Passenger van seat upholstery design with stitched leather-look panels"
           className="absolute inset-0 -z-20 h-full w-full object-cover opacity-35"
         />

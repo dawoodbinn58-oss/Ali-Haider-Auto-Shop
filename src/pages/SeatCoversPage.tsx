@@ -68,7 +68,7 @@ export function SeatCoversPage() {
       {/* Hero Banner */}
       <section className="relative isolate overflow-hidden bg-neutral-950 text-white">
         <img
-          src="/images/high-roof-van-seating.jpg"
+          src="/images/high-roof-seat-poshish-red-black.jpeg"
           alt="High roof passenger van cabin with upholstered seats and blue curtains"
           className="absolute inset-0 -z-20 h-full w-full object-cover opacity-35"
         />
