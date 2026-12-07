@@ -67,7 +67,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                 autoFocus
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search seat covers, car poshish, Civic, Corolla, leather..."
+                placeholder="Search Hiace High Roof, seat poshish, stitching, leather..."
                 className="w-full bg-transparent text-sm text-white placeholder-neutral-400 focus:outline-none sm:text-base"
               />
               <button
@@ -87,7 +87,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
 
               {results.length === 0 ? (
                 <div className="px-4 py-8 text-center text-sm text-neutral-400">
-                  No products matched "{query}". Try searching for "Leather", "Poshish", "Civic", or "Corolla".
+                  No products matched "{query}". Try "Hiace", "High Roof", "Poshish", or "Stitching".
                 </div>
               ) : (
                 results.map((product) => (

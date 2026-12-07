@@ -1,10 +1,8 @@
 export type CategorySlug =
-  | 'leather-seat-covers'
-  | 'fabric-seat-covers'
-  | 'custom-seat-covers'
-  | 'universal-seat-covers'
-  | 'car-poshish'
-  | 'genuine-car-seats';
+  | 'high-roof-seat-covers'
+  | 'custom-seat-poshish'
+  | 'luxury-van-upholstery'
+  | 'high-roof-interior-trim';
 
 export interface Category {
   id: string;

@@ -50,7 +50,7 @@ export function ProductDetailsPage() {
       : 'Product Not Found | Ali Haider Auto Studio',
     description: product
       ? `${product.shortDescription} Sample price ${formatPKR(product.pricePKR)} at Ali Haider Auto Studio, Multan.`
-      : 'Browse car seat covers and car poshish at Ali Haider Auto Studio.',
+      : 'Browse Toyota Hiace High Roof seat covers and passenger van poshish at Ali Haider Auto Studio.',
   });
 
   if (!product) {
@@ -242,7 +242,7 @@ export function ProductDetailsPage() {
               <div className="mt-6 rounded-2xl border border-neutral-200 bg-neutral-50 p-4">
                 <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-neutral-900 uppercase">
                   <Car className="h-4 w-4 text-amber-600" />
-                  Compatible Car Models
+                  Hiace Fitment &amp; Seat Layout
                 </div>
                 <div className="mt-2.5 flex flex-wrap gap-1.5">
                   {product.compatibleCars.map((car) => (
@@ -259,7 +259,7 @@ export function ProductDetailsPage() {
                     type="text"
                     value={carModelInput}
                     onChange={(e) => setCarModelInput(e.target.value)}
-                    placeholder="Optional: Enter your exact car model & year for WhatsApp order"
+                    placeholder="Optional: Hiace model year and seat-row details for your WhatsApp quote"
                     className="w-full rounded-xl border border-neutral-200 bg-white px-3 py-2 text-xs text-neutral-900 focus:border-amber-500 focus:outline-none"
                   />
                 </div>

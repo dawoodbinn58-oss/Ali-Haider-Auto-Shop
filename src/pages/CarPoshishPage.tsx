@@ -8,31 +8,34 @@ import { buildGeneralWhatsAppUrl } from '../utils/whatsapp';
 
 const POSHISH_SERVICES = [
   {
-    title: 'Full Cabin Seat & Door Card Poshish',
-    desc: 'Coordinated seat upholstery and padded door trim panels wrapped in matching leather or fabric.',
+    title: 'Hiace High Roof Seat Poshish',
+    desc: 'Seat-by-seat measurement, custom upholstery patterns, and matching headrests for your van’s layout.',
     icon: Sparkles,
   },
   {
-    title: 'Hand-Stitched Steering & Gear Wraps',
-    desc: 'Custom perforated and smooth leather hand-sewn over your steering wheel, gear knob, and boot.',
+    title: 'Passenger-Ready Seat Finishing',
+    desc: 'Choose durable leather-look or breathable fabric, supportive foam options, and neat reinforced stitching.',
     icon: Wrench,
   },
   {
-    title: 'Dashboard & Center Console Trim',
-    desc: 'Heat-resistant leather wrapping for sun-faded dashboards and center armrests.',
+    title: 'High Roof Cabin Decoration',
+    desc: 'Coordinate ceiling lining, side panels, armrests, and curtains with your custom seat design.',
     icon: ShieldCheck,
   },
 ];
 
 export function CarPoshishPage() {
   useDocumentMeta({
-    title: 'Car Poshish & Interior Decoration in Multan | Ali Haider Auto Studio',
+    title: 'Hiace High Roof Seat Poshish & Interior Decoration | Ali Haider Auto Studio',
     description:
-      'Complete Car Poshish, door panel wrapping, steering stitching, dashboard leather trim, and genuine seats in Multan at Ali Haider Auto Studio.',
+      'Custom Toyota Hiace High Roof seat poshish, passenger van upholstery, and matching cabin decoration in Multan, Pakistan.',
   });
 
   const poshishAndInteriorProducts = PRODUCTS.filter(
-    (p) => p.category === 'car-poshish' || p.category === 'genuine-car-seats',
+    (product) =>
+      product.category === 'custom-seat-poshish' ||
+      product.category === 'luxury-van-upholstery' ||
+      product.category === 'high-roof-interior-trim',
   );
 
   return (
@@ -40,32 +43,33 @@ export function CarPoshishPage() {
       {/* Hero Banner */}
       <section className="relative isolate overflow-hidden bg-neutral-950 text-white">
         <img
-          src="/images/leather-brown-1.jpg"
-          alt="Full Car Poshish and luxury interior work at Ali Haider Auto Studio"
+          src="/images/van-seat-poshish.jpg"
+          alt="Coordinated passenger van seat upholstery and interior trim"
           className="absolute inset-0 -z-20 h-full w-full object-cover opacity-40"
         />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black via-black/80 to-black/35" />
 
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
           <span className="text-xs font-bold tracking-[0.2em] text-amber-400 uppercase">
-            Complete Interior Transformation
+            Toyota Hiace High Roof • Custom Fit
           </span>
           <h1 className="font-display mt-2 text-3xl font-extrabold text-white sm:text-5xl">
-            Car Poshish &amp; Interior Decoration
+            High Roof Seat Poshish &amp; Cabin Design
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-neutral-300 sm:text-base">
-            From full cabin upholstery and door panels to genuine seat replacements and custom floor
-            mats — crafted at our studio near Purani Mandi Pull, Chowk Multan.
+            Custom seat covers and upholstery for Toyota Hiace High Roof vans, from the first seat
+            row to matching cabin trim. Designs, materials, and final fit are confirmed around your
+            vehicle’s layout at our Multan studio.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
             <a
-              href={buildGeneralWhatsAppUrl('I would like a quote for full Car Poshish in Multan.')}
+              href={buildGeneralWhatsAppUrl('I would like a quote for Toyota Hiace High Roof seat poshish and interior decoration.')}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl bg-amber-400 px-6 py-3 text-xs font-bold text-black transition hover:bg-amber-300"
             >
               <MessageCircle className="h-4 w-4" />
-              Book Poshish Consultation
+              Discuss Your Hiace Design
             </a>
           </div>
         </div>
@@ -96,16 +100,16 @@ export function CarPoshishPage() {
         </div>
       </section>
 
-      {/* Poshish & Genuine Seats Catalog */}
+      {/* High Roof Poshish Catalog */}
       <section className="border-t border-neutral-200 bg-neutral-50 py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
             <div>
               <span className="text-xs font-bold tracking-[0.2em] text-amber-600 uppercase">
-                Packages &amp; Genuine Seats
+                Custom Seat &amp; Cabin Packages
               </span>
               <h2 className="font-display mt-1.5 text-2xl font-extrabold text-neutral-950 sm:text-3xl">
-                Car Poshish Packages &amp; OEM Seats
+                High Roof Poshish &amp; Interior Finishing
               </h2>
             </div>
             <div className="flex items-center gap-2 text-xs text-neutral-600">

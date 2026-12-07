@@ -7,9 +7,9 @@ import { buildGeneralWhatsAppUrl } from '../utils/whatsapp';
 
 export function AboutPage() {
   useDocumentMeta({
-    title: 'About Us | Ali Haider Auto Studio – Multan, Pakistan',
+    title: 'About Ali Haider Auto Studio | Hiace High Roof Poshish in Multan',
     description:
-      'Learn about Ali Haider Auto Studio in Multan — local specialists in Car Seat Covers, Car Poshish, Genuine Car Seats, and Interior Decoration.',
+      'Learn about Ali Haider Auto Studio in Multan, specializing in Toyota Hiace High Roof seat covers, custom seat poshish, and passenger van upholstery.',
   });
 
   return (
@@ -31,8 +31,8 @@ export function AboutPage() {
             {BUSINESS_INFO.name}
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-neutral-300 sm:text-base">
-            Your local automotive seat cover, car poshish, and interior decoration studio in
-            Multan, Pakistan.
+            A Multan studio focused on Toyota Hiace High Roof seat covers, custom seat poshish,
+            and passenger van interior finishing.
           </p>
         </div>
       </section>
@@ -42,22 +42,22 @@ export function AboutPage() {
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div>
             <h2 className="font-display text-2xl font-extrabold text-neutral-950 sm:text-3xl">
-              Crafted Car Interiors Built for Comfort &amp; Durability
+              High Roof Seat Poshish, Made Around Your Van
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-neutral-600">
               Located at{' '}
               <span className="font-semibold text-neutral-900">
                 {BUSINESS_INFO.location.englishLine}
               </span>
-              , <strong className="text-neutral-950">{BUSINESS_INFO.name}</strong> provides
-              tailored interior solutions for car owners across Multan and surrounding areas.
-              Whether you drive a compact city hatchback, a family sedan, or an SUV, we focus on
-              clean stitching, breathable materials, and neat installation.
+              , <strong className="text-neutral-950">{BUSINESS_INFO.name}</strong>               provides
+              made-to-measure seat covers and upholstery for Toyota Hiace High Roof and passenger
+              vans across Multan and surrounding areas. We focus on seat-row fit, clean stitching,
+              practical materials, and careful installation.
             </p>
             <p className="mt-4 text-sm leading-relaxed text-neutral-600">
-              From ready-fit universal seat cover sets to bespoke diamond-quilted custom interiors,
-              complete door &amp; dashboard poshish, and clean genuine OEM seats — every vehicle is
-              handled with care.
+              Discuss your van’s model year and seating layout with us, then choose the material,
+              color, panel design, and stitch finish. Matching ceiling lining, side panels, and
+              armrests can be planned with the seats for a coordinated cabin.
             </p>
 
             <div className="mt-8 rounded-2xl border border-neutral-200 bg-neutral-50 p-5">
@@ -78,8 +78,8 @@ export function AboutPage() {
           <div className="space-y-6">
             <div className="overflow-hidden rounded-2xl border border-neutral-200">
               <img
-                src="/images/tan-sport-dash.jpg"
-                alt="Car interior poshish and dashboard trim detail"
+                src="/images/high-roof-van-seating.jpg"
+                alt="Passenger van seat upholstery and coordinated cabin trim"
                 className="h-64 w-full object-cover sm:h-72"
               />
             </div>

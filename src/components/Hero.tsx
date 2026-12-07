@@ -15,8 +15,8 @@ export function Hero() {
         className="absolute inset-0 -z-20"
       >
         <img
-          src="/images/porsche-red-stitch.jpg"
-          alt="Luxury custom leather car seat covers and interior craftsmanship by Ali Haider Auto Studio"
+          src="/images/high-roof-van-seating.jpg"
+          alt="Passenger van cabin with upholstered seats and high roof interior trim"
           className="h-full w-full object-cover object-center opacity-50"
         />
       </motion.div>
@@ -34,7 +34,7 @@ export function Hero() {
             className="mb-5 inline-flex items-center gap-2 rounded-full border border-amber-400/35 bg-amber-400/10 px-4 py-1.5 text-xs font-semibold tracking-wider text-amber-300 uppercase backdrop-blur-sm"
           >
             <ShieldCheck className="h-4 w-4 text-amber-400" />
-            Multan’s Dedicated Car Interior Studio
+            Toyota Hiace High Roof • Seat Poshish Specialists
           </motion.div>
 
           <motion.h1
@@ -43,7 +43,7 @@ export function Hero() {
             transition={{ duration: 0.55, delay: 0.08 }}
             className="font-display text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl"
           >
-            Transform Your <span className="text-amber-400">Car Interior</span>
+            High Roof Seat Poshish, <span className="text-amber-400">Made to Fit</span>
           </motion.h1>
 
           <motion.p
@@ -52,7 +52,7 @@ export function Hero() {
             transition={{ duration: 0.55, delay: 0.16 }}
             className="mt-5 text-base leading-relaxed text-neutral-300 sm:text-xl"
           >
-            Premium Car Seat Covers &amp; Interior Solutions in Multan
+            Custom Hiace Seat Covers &amp; Passenger Van Upholstery in Multan
           </motion.p>
 
           <motion.p
@@ -61,8 +61,9 @@ export function Hero() {
             transition={{ duration: 0.55, delay: 0.22 }}
             className="mt-3 max-w-xl text-sm leading-relaxed text-neutral-400"
           >
-            From tailored diamond-quilted leather seat covers to complete cabin car poshish and
-            genuine car seats — crafted with precision for sedans, hatchbacks, and SUVs.
+            Seat-by-seat patterns, premium leather-look and breathable fabrics, clean stitching, and
+            coordinated cabin finishing for Toyota Hiace High Roof passenger vans. Bring your van
+            layout and choose a design that fits the way you travel.
           </motion.p>
 
           <motion.div
@@ -75,7 +76,7 @@ export function Hero() {
               to="/shop"
               className="group inline-flex items-center gap-2.5 rounded-xl bg-amber-400 px-6 py-3.5 text-sm font-bold text-black shadow-lg shadow-amber-500/20 transition-all duration-200 hover:-translate-y-0.5 hover:bg-amber-300"
             >
-              Explore Collection
+              Explore High Roof Designs
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
 

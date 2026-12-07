@@ -1,7 +1,7 @@
 export const BUSINESS_INFO = {
   name: 'Ali Haider Auto Studio',
   shortName: 'Ali Haider Auto',
-  announcement: 'Welcome to Ali Haider Auto Studio – Premium Car Interior Solutions',
+  announcement: 'Toyota Hiace High Roof Seat Poshish • Custom Passenger Van Upholstery • Multan',
   phones: [
     { display: '0321-6157351', raw: '03216157351', tel: 'tel:+923216157351' },
     { display: '0319-6157359', raw: '03196157359', tel: 'tel:+923196157359' },
@@ -18,38 +18,38 @@ export const BUSINESS_INFO = {
     country: 'Pakistan',
   },
   businessCategories: [
-    'Car Seat Covers',
-    'Car Poshish',
-    'Car Interior Accessories',
-    'Genuine Car Seats',
-    'Custom Car Seat Covers',
-    'Car Interior Decoration',
+    'Toyota Hiace High Roof Seat Covers',
+    'Custom High Roof Seat Poshish',
+    'Luxury Passenger Van Upholstery',
+    'Custom Seating Designs',
+    'High Roof Interior Decoration',
+    'Leather, Fabric & Stitching Choices',
   ],
   whyChooseUs: [
     {
-      title: 'Premium Quality Materials',
+      title: 'High Roof Fitment Focus',
       description:
-        'Automotive-grade perforated leather, high-density foam backing, breathable sports mesh, and durable stitching selected for Pakistani weather conditions.',
+        'Our work is centered on Toyota Hiace High Roof and passenger vans, with the seat rows and cabin layout measured before stitching.',
     },
     {
-      title: 'Professional Car Interior Solutions',
+      title: 'Made-to-Measure Poshish',
       description:
-        'Complete cabin upholstery including seat covers, door panel poshish, steering wraps, center consoles, and precision floor fitments.',
+        'Custom seat patterns, row-by-row fitting, matching panels, and carefully finished edges for your van’s actual interior.',
     },
     {
-      title: 'Custom Seat Cover Designs',
+      title: 'Materials & Stitching Options',
       description:
-        'Tailored diamond quilting, two-tone color combinations, contrast piping, and OEM-style pattern fitting for sedans, hatchbacks, and SUVs.',
+        'Choose from leather-look, breathable fabric, two-tone combinations, quilted panels, piping, and contrast thread.',
     },
     {
-      title: 'Affordable Prices',
+      title: 'Passenger Comfort',
       description:
-        'Direct studio craftsmanship in Multan with transparent sample pricing and options tailored to your preferred material grade and budget.',
+        'Upholstery choices are planned for everyday use and long passenger journeys in Pakistan’s heat and dusty conditions.',
     },
     {
-      title: 'Customer Satisfaction',
+      title: 'Local Studio, Direct Contact',
       description:
-        'Careful installation, neat finish around headrests and armrests, and attentive support before and after your visit.',
+        'Discuss your Hiace model, seat layout, preferred finish, and fitting visit directly with our Multan studio.',
     },
   ],
 } as const;

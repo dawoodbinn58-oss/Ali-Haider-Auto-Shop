@@ -57,7 +57,7 @@ export function Cart() {
                   </div>
                   <p className="font-display text-base font-bold text-neutral-900">Your cart is empty</p>
                   <p className="mt-1.5 max-w-xs text-xs text-neutral-500">
-                    Explore our custom car seat covers, leather sets, and car poshish solutions.
+                    Explore custom Hiace High Roof seat covers, passenger van upholstery, and cabin poshish.
                   </p>
                   <Link
                     to="/shop"
@@ -168,7 +168,7 @@ export function Cart() {
             {items.length > 0 && (
               <div className="border-t border-neutral-200 bg-neutral-50 px-5 py-4">
                 <div className="mb-3 rounded-lg border border-amber-300/60 bg-amber-50 px-3 py-2 text-[11px] text-amber-900">
-                  Prices shown are <strong>sample estimates</strong>. Confirm exact quote and fitting slot on WhatsApp.
+                  Seat covers are PKR 59,000–60,000. Custom service estimates and fitting details are confirmed on WhatsApp.
                 </div>
 
                 <div className="space-y-1.5 text-sm">

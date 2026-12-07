@@ -27,9 +27,9 @@ const WHY_ICONS = [ShieldCheck, Sparkles, Palette, Tag, Award];
 
 export function HomePage() {
   useDocumentMeta({
-    title: 'Ali Haider Auto Studio | Premium Car Seat Covers & Car Poshish in Multan',
+    title: 'Hiace High Roof Seat Poshish in Multan | Ali Haider Auto Studio',
     description:
-      'Ali Haider Auto Studio in Multan, Pakistan — Car Seat Covers, Car Poshish, Genuine Car Seats, Custom Seat Covers & Interior Decoration at Purani Mandi Pull, Chowk Multan.',
+      'Ali Haider Auto Studio specializes in Toyota Hiace High Roof seat covers, custom seat poshish, passenger van upholstery, and high roof interior decoration in Multan, Pakistan.',
   });
 
   const featuredProducts = PRODUCTS.filter((p) => p.featured).slice(0, 8);
@@ -48,11 +48,11 @@ export function HomePage() {
                 Explore Categories
               </span>
               <h2 className="font-display mt-2 text-2xl font-extrabold text-neutral-950 sm:text-3xl">
-                Complete Car Interior Categories
+                High Roof Seat Poshish & Upholstery
               </h2>
               <p className="mt-2 max-w-2xl text-sm text-neutral-600">
-                Choose from tailored leather, breathable fabric, universal ready-fit sets, full car
-                poshish, and genuine car seats.
+                Focused services for Toyota Hiace High Roof vans: custom seat covers, full seat
+                poshish, passenger upholstery, and matching cabin trim.
               </p>
             </div>
             <Link
@@ -63,7 +63,7 @@ export function HomePage() {
             </Link>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {CATEGORIES.map((category, index) => (
               <CategoryCard key={category.id} category={category} index={index} />
             ))}
@@ -80,11 +80,14 @@ export function HomePage() {
                 Featured Collection
               </span>
               <h2 className="font-display mt-2 text-2xl font-extrabold text-neutral-950 sm:text-3xl">
-                Popular Seat Covers &amp; Poshish Packages
+                Popular Hiace High Roof Designs
               </h2>
               <p className="mt-2 max-w-2xl text-sm text-neutral-600">
-                Prices listed below are <span className="font-semibold text-neutral-900">sample catalog prices in PKR</span>.
-                Confirm exact vehicle fitment and live studio pricing via WhatsApp.
+                Hiace High Roof seat covers are PKR 59,000–60,000. Custom poshish and full-cabin
+                service estimates depend on your van’s layout and requested work.
+              </p>
+              <p className="mt-2 text-xs text-neutral-500">
+                Photos are design references; final patterns and colors are confirmed against your van.
               </p>
             </div>
             <Link
@@ -154,14 +157,14 @@ export function HomePage() {
             className="relative overflow-hidden rounded-2xl border border-neutral-200 bg-neutral-950 shadow-xl"
           >
             <img
-              src="/images/tan-sport-dash.jpg"
-              alt="Custom leather car interior poshish craftsmanship at Ali Haider Auto Studio Multan"
+              src="/images/van-seat-poshish.jpg"
+              alt="Passenger van seats with coordinated upholstery and cabin trim"
               loading="lazy"
               className="h-80 w-full object-cover sm:h-[420px]"
             />
             <div className="absolute right-4 bottom-4 left-4 rounded-xl border border-white/15 bg-black/80 p-4 text-white backdrop-blur-md">
               <p className="text-[11px] font-bold tracking-wider text-amber-400 uppercase">
-                Studio Location • Multan
+                High Roof Poshish • Multan
               </p>
               <p className="font-urdu mt-1 text-base" dir="rtl">
                 {BUSINESS_INFO.location.urduAddress}
@@ -179,17 +182,17 @@ export function HomePage() {
               About Our Multan Studio
             </span>
             <h2 className="font-display mt-2 text-2xl font-extrabold text-neutral-950 sm:text-3xl">
-              Crafted Car Interiors &amp; Seat Covers at Chowk Multan
+              Hiace High Roof Seat Poshish in Chowk Multan
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-neutral-600">
               <strong className="text-neutral-950">{BUSINESS_INFO.name}</strong> is a local
-              automotive interior and seat-cover studio located at{' '}
+              specialist High Roof seat-poshish studio located at{' '}
               <span className="font-semibold text-neutral-900">
                 {BUSINESS_INFO.location.englishLine}
               </span>{' '}
-              ({BUSINESS_INFO.location.city}, {BUSINESS_INFO.location.country}). We help daily
-              drivers, families, and car enthusiasts upgrade and protect their vehicle cabins with
-              clean, well-fitted upholstery.
+              ({BUSINESS_INFO.location.city}, {BUSINESS_INFO.location.country}). We focus on Toyota
+              Hiace High Roof and passenger vans, creating made-to-measure seat covers, custom
+              upholstery, and coordinated cabin decoration.
             </p>
 
             <div className="mt-6 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
@@ -212,7 +215,7 @@ export function HomePage() {
                 to="/car-poshish"
                 className="inline-flex items-center gap-2 rounded-xl border border-neutral-300 px-5 py-3 text-xs font-bold text-neutral-900 transition hover:border-neutral-950"
               >
-                Explore Car Poshish
+                Explore High Roof Poshish
               </Link>
             </div>
           </motion.div>
@@ -231,8 +234,8 @@ export function HomePage() {
                 Visit or Contact Ali Haider Auto Studio
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-neutral-600">
-                Have a specific car model or custom design in mind? Call our Multan studio directly
-                or send your seat cover inquiry on WhatsApp.
+                Have a Hiace model, seat layout, or custom design in mind? Call our Multan studio
+                or send your van upholstery inquiry on WhatsApp.
               </p>
 
               <div className="mt-6 space-y-4">

@@ -47,7 +47,7 @@ export function App() {
     <CartProvider>
       <BrowserRouter>
         <ScrollToTop />
-        <div className="flex min-h-screen flex-col bg-white text-neutral-950">
+        <div className="flex min-h-screen flex-col overflow-x-clip bg-white text-neutral-950">
           <Navbar />
           <main className="flex-1">
             <AnimatedRoutes />

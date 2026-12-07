@@ -18,7 +18,7 @@ export function ContactForm() {
       ``,
       `*Name:* ${name || 'Customer'}`,
       `*Phone:* ${phone || 'Not provided'}`,
-      `*Car Model:* ${carModel || 'Not specified'}`,
+      `*Van Model & Year:* ${carModel || 'Not specified'}`,
       `*Service / Category:* ${category}`,
       `*Message:* ${message || 'Please share details and pricing.'}`,
     ].join('\n');
@@ -82,7 +82,8 @@ export function ContactForm() {
         Request a Custom Quote or Booking
       </h3>
       <p className="mt-1 text-xs text-neutral-500">
-        Tell us your car model and preferred material — we’ll confirm pricing and studio slot in Multan.
+        Tell us your Hiace model year, seat layout, and preferred material — we’ll confirm the quote
+        and studio slot in Multan.
       </p>
 
       <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -118,7 +119,7 @@ export function ContactForm() {
 
         <div>
           <label htmlFor="contact-car" className="mb-1.5 block text-xs font-semibold text-neutral-700">
-            Car Make &amp; Model *
+            Van Model &amp; Year *
           </label>
           <input
             id="contact-car"
@@ -126,7 +127,7 @@ export function ContactForm() {
             required
             value={carModel}
             onChange={(e) => setCarModel(e.target.value)}
-            placeholder="e.g. Toyota Corolla 2022"
+            placeholder="e.g. Toyota Hiace High Roof, 2019"
             className="w-full rounded-xl border border-neutral-300 px-3.5 py-2.5 text-sm text-neutral-900 focus:border-amber-500 focus:outline-none"
           />
         </div>
@@ -159,7 +160,7 @@ export function ContactForm() {
           rows={4}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
-          placeholder="Let us know preferred colors, stitching style, or full car poshish details..."
+          placeholder="Share your Hiace seat layout, preferred material, colors, stitching, or cabin trim details..."
           className="w-full rounded-xl border border-neutral-300 px-3.5 py-2.5 text-sm text-neutral-900 focus:border-amber-500 focus:outline-none"
         />
       </div>

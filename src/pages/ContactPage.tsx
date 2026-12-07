@@ -23,8 +23,8 @@ export function ContactPage() {
             Visit Our Studio or Order on WhatsApp
           </h1>
           <p className="mt-3 max-w-2xl text-sm text-neutral-300">
-            Reach us by phone, WhatsApp, or visit our workshop in Multan for material samples,
-            custom pattern measurements, and direct installation.
+            Reach us by phone, WhatsApp, or visit our workshop in Multan to discuss Toyota Hiace
+            High Roof seat poshish, material samples, and van fitment.
           </p>
         </div>
       </section>
@@ -90,8 +90,8 @@ export function ContactPage() {
                     {BUSINESS_INFO.whatsapp.display}
                   </p>
                   <p className="mt-1 text-xs text-emerald-800">
-                    Share your car model and photos of your seats for quick recommendations and
-                    pricing.
+                    Share your Hiace model year, seat layout, and photos of the seats for quick
+                    recommendations and a quote.
                   </p>
                   <a
                     href={buildGeneralWhatsAppUrl()}

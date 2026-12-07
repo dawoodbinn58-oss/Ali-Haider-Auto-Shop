@@ -15,9 +15,9 @@ const LOAD_MORE_STEP = 4;
 
 export function ShopPage() {
   useDocumentMeta({
-    title: 'Shop Premium Car Seat Covers & Poshish | Ali Haider Auto Studio Multan',
+    title: 'Shop Hiace High Roof Seat Covers & Poshish | Ali Haider Auto Studio',
     description:
-      'Browse our full collection of Leather Seat Covers, Fabric Seat Covers, Custom Seat Covers, Universal Sets, Car Poshish & Genuine Car Seats in Multan.',
+      'Browse Toyota Hiace High Roof seat covers, custom seat poshish, passenger van upholstery, and high roof interior decoration in Multan.',
   });
 
   const [searchParams, setSearchParams] = useSearchParams();
@@ -112,26 +112,26 @@ export function ShopPage() {
       {/* Collection Banner */}
       <section className="relative isolate overflow-hidden bg-neutral-950 text-white">
         <img
-          src="/images/leather-black-cabin.jpg"
-          alt="Premium Car Seat Covers Collection at Ali Haider Auto Studio"
+          src="/images/custom-van-seat-design.jpg"
+          alt="Passenger van seat upholstery design with stitched leather-look panels"
           className="absolute inset-0 -z-20 h-full w-full object-cover opacity-35"
         />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black via-black/80 to-black/40" />
 
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
           <span className="inline-block rounded-full border border-amber-400/40 bg-amber-400/10 px-3.5 py-1 text-[11px] font-bold tracking-[0.2em] text-amber-400 uppercase">
-            Ali Haider Auto Studio Collection
+            Made for Hiace High Roof
           </span>
           <h1 className="font-display mt-3 text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-            Premium Car Seat Covers
+            Seat Poshish &amp; Van Upholstery
           </h1>
           <p className="mt-2 text-base font-medium text-amber-300 sm:text-lg">
-            Upgrade Your Driving Experience
+            Toyota Hiace High Roof • Multan, Pakistan
           </p>
           <p className="mt-3 max-w-2xl text-xs leading-relaxed text-neutral-300 sm:text-sm">
-            Browse our curated catalog of leather, fabric, custom-stitched, universal seat covers,
-            full car poshish packages, and genuine OEM seats. Sample PKR pricing is marked for
-            reference.
+            Explore custom seat covers, full seat poshish, passenger van upholstery, and coordinated
+            roof and cabin trim. Hiace High Roof seat covers are PKR 59,000–60,000; custom poshish
+            and full-cabin service prices are estimates based on your van layout.
           </p>
         </div>
       </section>
@@ -150,7 +150,7 @@ export function ShopPage() {
                   : 'border border-neutral-200 bg-white text-neutral-700 hover:border-neutral-400'
               }`}
             >
-              All Products ({PRODUCTS.length})
+              All High Roof Services ({PRODUCTS.length})
             </button>
             {CATEGORIES.map((cat) => (
               <button
@@ -180,7 +180,7 @@ export function ShopPage() {
                   setSearchQuery(e.target.value);
                   setVisibleCount(INITIAL_VISIBLE_COUNT);
                 }}
-                placeholder="Search by product, car model, material..."
+                placeholder="Search Hiace model, seat design, material..."
                 className="w-full rounded-xl border border-neutral-200 bg-neutral-50 py-2.5 pr-3 pl-10 text-xs text-neutral-900 focus:border-amber-500 focus:bg-white focus:outline-none sm:text-sm"
               />
             </div>
@@ -197,7 +197,7 @@ export function ShopPage() {
                 }}
                 className="w-full rounded-xl border border-neutral-200 bg-neutral-50 px-3 py-2.5 text-xs font-medium text-neutral-800 focus:border-amber-500 focus:outline-none sm:text-sm"
               >
-                <option value="all">All Price Ranges (Sample PKR)</option>
+                <option value="all">All Price Ranges (PKR)</option>
                 <option value="under-25k">Under PKR 25,000</option>
                 <option value="25k-45k">PKR 25,000 – 45,000</option>
                 <option value="above-45k">Above PKR 45,000</option>
@@ -257,14 +257,14 @@ export function ShopPage() {
               </span>
             </div>
             <span className="rounded-md bg-amber-100 px-2.5 py-1 text-[11px] font-medium text-amber-900">
-              Note: Sample PKR pricing shown — confirm final rate on WhatsApp
+              Seat covers: PKR 59,000–60,000 • Custom services: estimate on WhatsApp
             </span>
           </div>
 
           {/* 4-Column Product Grid */}
           <ProductGrid
             products={visibleProducts}
-            emptyMessage="Try clearing one of your active filters or searching for another car model."
+            emptyMessage="Try clearing a filter or search for Hiace, High Roof, seat poshish, or a material."
           />
 
           {/* Load More Button */}

@@ -8,18 +8,17 @@ import { useDocumentMeta } from '../utils/seo';
 import { buildGeneralWhatsAppUrl } from '../utils/whatsapp';
 
 const SEAT_COVER_TABS = [
-  { slug: 'all', label: 'All Seat Covers' },
-  { slug: 'leather-seat-covers', label: 'Leather Seat Covers' },
-  { slug: 'fabric-seat-covers', label: 'Fabric Seat Covers' },
-  { slug: 'custom-seat-covers', label: 'Custom Seat Covers' },
-  { slug: 'universal-seat-covers', label: 'Universal Seat Covers' },
+  { slug: 'all', label: 'All Seat Designs' },
+  { slug: 'high-roof-seat-covers', label: 'Hiace High Roof Covers' },
+  { slug: 'custom-seat-poshish', label: 'Custom Seat Poshish' },
+  { slug: 'luxury-van-upholstery', label: 'Passenger Van Upholstery' },
 ];
 
 export function SeatCoversPage() {
   useDocumentMeta({
-    title: 'Car Seat Covers in Multan | Leather, Fabric & Custom Covers – Ali Haider Auto Studio',
+    title: 'Toyota Hiace High Roof Seat Covers in Multan | Ali Haider Auto Studio',
     description:
-      'Shop tailored Leather Seat Covers, breathable Fabric Seat Covers, Custom Seat Covers, and Universal Sets at Ali Haider Auto Studio Multan.',
+      'Explore made-to-measure Toyota Hiace High Roof seat covers, custom seat poshish, leather-look finishes, breathable fabrics, and passenger van upholstery in Multan.',
   });
 
   const [searchParams, setSearchParams] = useSearchParams();
@@ -35,10 +34,9 @@ export function SeatCoversPage() {
 
   const seatCoverProducts = useMemo(() => {
     const allowedSlugs = new Set([
-      'leather-seat-covers',
-      'fabric-seat-covers',
-      'custom-seat-covers',
-      'universal-seat-covers',
+      'high-roof-seat-covers',
+      'custom-seat-poshish',
+      'luxury-van-upholstery',
     ]);
     const q = query.trim().toLowerCase();
 
@@ -70,22 +68,22 @@ export function SeatCoversPage() {
       {/* Hero Banner */}
       <section className="relative isolate overflow-hidden bg-neutral-950 text-white">
         <img
-          src="/images/white-leather-bmw.jpg"
-          alt="Tailored leather and fabric car seat covers in Multan"
+          src="/images/high-roof-van-seating.jpg"
+          alt="High roof passenger van cabin with upholstered seats and blue curtains"
           className="absolute inset-0 -z-20 h-full w-full object-cover opacity-35"
         />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black via-black/80 to-black/40" />
 
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
           <span className="text-xs font-bold tracking-[0.2em] text-amber-400 uppercase">
-            Tailored Upholstery
+            Toyota Hiace High Roof • Multan
           </span>
           <h1 className="font-display mt-2 text-3xl font-extrabold text-white sm:text-5xl">
-            Car Seat Covers Collection
+            High Roof Seat Covers &amp; Poshish
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-neutral-300">
-            Explore Leather, Breathable Fabric, Custom Quilted, and Universal Car Seat Covers with
-            precise fitting at Ali Haider Auto Studio, Multan.
+            Seat covers are patterned for your Hiace’s actual seat rows, headrests, and armrests.
+            Choose leather-look or breathable fabric, panel design, and stitching details.
           </p>
         </div>
       </section>
@@ -117,7 +115,7 @@ export function SeatCoversPage() {
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search by car model or fabric..."
+                placeholder="Search Hiace model, material, or stitching..."
                 className="w-full rounded-xl border border-neutral-200 bg-white py-2.5 pr-3 pl-10 text-xs text-neutral-900 focus:border-amber-500 focus:outline-none"
               />
             </div>
@@ -129,15 +127,15 @@ export function SeatCoversPage() {
           <div className="mt-12 flex flex-col items-start justify-between gap-4 rounded-2xl border border-neutral-800 bg-neutral-950 p-6 text-white sm:flex-row sm:items-center sm:p-8">
             <div>
               <h2 className="font-display text-lg font-bold text-white sm:text-xl">
-                Need Custom Stitching for Your Specific Car Model?
+                Need a Custom Design for Your Hiace High Roof?
               </h2>
               <p className="mt-1 text-xs text-neutral-400">
-                Message us your car’s make and model year on WhatsApp — we craft custom patterns for
-                sedans, hatchbacks, and SUVs in Multan.
+                Send your Hiace model year and a photo of the seat rows on WhatsApp. We’ll discuss
+                the material, fitment, and a studio quote with you.
               </p>
             </div>
             <a
-              href={buildGeneralWhatsAppUrl('I want to inquire about custom car seat covers for my car.')}
+              href={buildGeneralWhatsAppUrl('I want to inquire about custom Toyota Hiace High Roof seat covers and poshish.')}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-emerald-600 px-5 py-3 text-xs font-bold text-white transition hover:bg-emerald-500"

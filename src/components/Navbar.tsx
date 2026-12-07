@@ -10,8 +10,8 @@ import { SearchModal } from './SearchModal';
 const NAV_LINKS = [
   { label: 'Home', to: '/' },
   { label: 'Shop', to: '/shop' },
-  { label: 'Seat Covers', to: '/seat-covers' },
-  { label: 'Car Poshish', to: '/car-poshish' },
+  { label: 'Hiace Seat Covers', to: '/seat-covers' },
+  { label: 'High Roof Poshish', to: '/car-poshish' },
   { label: 'About Us', to: '/about' },
   { label: 'Contact Us', to: '/contact' },
 ];

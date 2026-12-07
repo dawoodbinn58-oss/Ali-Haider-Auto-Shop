@@ -25,8 +25,8 @@ export function buildProductOrderWhatsAppUrl(
     `*Product:* ${product.name}`,
     `*SKU:* ${product.sku}`,
     `*Quantity:* ${quantity}`,
-    `*Sample Unit Price:* ${formatPKR(product.pricePKR)}`,
-    `*Estimated Total:* ${formatPKR(total)}`,
+    `*${product.isSamplePrice ? 'Sample Unit Price' : 'Unit Price'}:* ${formatPKR(product.pricePKR)}`,
+    `*${product.isSamplePrice ? 'Estimated Total' : 'Total'}:* ${formatPKR(total)}`,
   ];
 
   if (selectedMaterial) {
@@ -36,11 +36,11 @@ export function buildProductOrderWhatsAppUrl(
     lines.push(`*Color / Trim:* ${selectedColor}`);
   }
   if (carModel && carModel.trim()) {
-    lines.push(`*Car Model:* ${carModel.trim()}`);
+    lines.push(`*Van Model & Seat Layout:* ${carModel.trim()}`);
   }
 
   lines.push(``);
-  lines.push(`*Customer Order Request:* Please confirm availability, exact final price, and fitting schedule in Multan.`);
+  lines.push(`*Customer Order Request:* Please confirm fitment, availability, and the fitting schedule in Multan.`);
 
   return buildWhatsAppUrl(lines.join('\n'));
 }
@@ -60,7 +60,7 @@ export function buildCartOrderWhatsAppUrl(items: CartItem[], subtotal: number): 
   });
 
   lines.push(``);
-  lines.push(`*Estimated Subtotal (Sample Prices):* ${formatPKR(subtotal)}`);
+  lines.push(`*Estimated Subtotal:* ${formatPKR(subtotal)}`);
   lines.push(`*Customer Order Request:* Please confirm stock, final pricing, and installation/delivery details.`);
 
   return buildWhatsAppUrl(lines.join('\n'));
@@ -69,6 +69,6 @@ export function buildCartOrderWhatsAppUrl(items: CartItem[], subtotal: number): 
 export function buildGeneralWhatsAppUrl(customTopic?: string): string {
   const message = customTopic
     ? `Assalam-o-Alaikum *${BUSINESS_INFO.name}*, ${customTopic}`
-    : `Assalam-o-Alaikum *${BUSINESS_INFO.name}*, I would like information about your car seat covers and car poshish services in Multan.`;
+    : `Assalam-o-Alaikum *${BUSINESS_INFO.name}*, I would like information about Toyota Hiace High Roof seat covers and passenger van poshish in Multan.`;
   return buildWhatsAppUrl(message);
 }

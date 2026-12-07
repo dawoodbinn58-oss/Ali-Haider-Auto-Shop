@@ -17,8 +17,8 @@ export function NotFoundPage() {
           Page Not Found
         </h1>
         <p className="mt-3 text-sm text-neutral-600">
-          The page you are looking for does not exist. Explore our seat covers and car poshish
-          collection instead.
+          The page you are looking for does not exist. Explore our Hiace High Roof seat covers and
+          passenger van poshish collection instead.
         </p>
         <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
           <Link

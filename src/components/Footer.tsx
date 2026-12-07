@@ -28,8 +28,8 @@ export function Footer() {
             </Link>
 
             <p className="mt-4 text-xs leading-relaxed text-neutral-400">
-              Specialists in Car Seat Covers, Custom Car Poshish, Genuine Car Seats, and Interior
-              Decoration in Multan, Pakistan.
+              Specialists in Toyota Hiace High Roof seat covers, custom seat poshish, passenger van
+              upholstery, and High Roof interior decoration in Multan, Pakistan.
             </p>
 
             <a
@@ -61,12 +61,12 @@ export function Footer() {
               </li>
               <li>
                 <Link to="/seat-covers" className="transition hover:text-amber-400">
-                  Seat Covers
+                  Hiace Seat Covers
                 </Link>
               </li>
               <li>
                 <Link to="/car-poshish" className="transition hover:text-amber-400">
-                  Car Poshish
+                  High Roof Poshish
                 </Link>
               </li>
               <li>
@@ -149,7 +149,7 @@ export function Footer() {
             © {currentYear} <span className="text-neutral-300">{BUSINESS_INFO.name}</span>. All
             rights reserved.
           </p>
-          <p>Sample catalogue pricing in PKR — contact us to confirm final studio quote.</p>
+          <p>Seat covers: PKR 59,000–60,000 • Custom service estimates confirmed with the studio.</p>
         </div>
       </div>
     </footer>
